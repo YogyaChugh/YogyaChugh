@@ -8,7 +8,7 @@
 
 ## Hey, I'm Yogya 👋
 
-I build things to find out how they work. Right now I'm a **Software Engineering Intern at [Meant2Bae](https://www.meant2bae.com)**, building **[ScreenDemons](https://screendemons.app)** as a freelancer, and working on **AnyStudio** on the side.
+I build things to find out how they work. Right now I'm a **Software Engineering Intern at [Meant2Bae](https://www.meant2bae.com)**, building **[ScreenDemons](https://screendemons.app)** as a freelancer, and working on **Burrow** (formerly AnyStudio) on the side.
 
 My whole résumé is a comic at **[yogya.dev](https://yogya.dev)**. It's the fastest way to see what I've done.
 
@@ -22,15 +22,15 @@ My whole résumé is a comic at **[yogya.dev](https://yogya.dev)**. It's the fas
 
 ## What I'm building
 
-- **[ScreenDemons](https://screendemons.app)** (freelance): an iPhone and Android app that cuts screen time through challenges with friends.
-- **[AnyStudio](https://yogya.dev/#anystudio)**: describe an app in plain words or drag it together, and get a real native Android and iPhone app. Written in Rust, in development.
+- **[ScreenDemons](https://screendemons.app)** (freelance): an iPhone and Android app that cuts screen time through challenges with friends. Live on the App Store.
+- **Burrow** (formerly AnyStudio): a compiler, written in Kotlin, that turns a JSON description of an app into one Kotlin Multiplatform project for Android, iOS and desktop, with a web editor and an MCP server for AI coding tools. It started in Rust. In development.
 - **[Webelo](https://github.com/YogyaChugh/Webelo)**: a C++ library that implements the WHATWG DOM standard, with Python bindings and a viewer that draws any web page as a tree. The long-term goal is a full browser.
 - **[Timberly](https://yogya-chugh.itch.io/timberly)**: a lumberjack game with an online leaderboard, for the web, Windows, macOS and Linux. [Play it](https://yogya-chugh.itch.io/timberly) or [read the code](https://github.com/YogyaChugh/Timberly).
 
 ## Tech I use
 
-**Languages:** C++ · Rust · Python · TypeScript · JavaScript · SQL  
-**Apps:** React · React Native · Expo · Electron  
+**Languages:** C++ · Rust · Kotlin · Python · TypeScript · JavaScript · SQL  
+**Apps:** React · React Native · Expo · Electron · Kotlin Multiplatform  
 **Backend:** Django · FastAPI · Flask · Node.js · Hono  
 **Data & cloud:** PostgreSQL · Supabase · Cloudflare (Workers, R2, D1, Pages) · Firebase  
 **Games, for fun:** Pygame · SDL · SFML
