@@ -1,16 +1,16 @@
-<a href="https://yogya.dev"><img src="banner.jpg" alt="Yogya Chugh, Software Engineer in Delhi, drawn as a comic character in a red hoodie and sunglasses. My résumé is a comic at yogya.dev" width="100%"></a>
+<a href="https://yogya.dev"><img src="banner-2026.jpg" alt="Yogya Chugh. I build apps, and everything behind them. yogya.dev" width="100%"></a>
 
 <p align="center">
-  <a href="https://yogya.dev"><img src="https://img.shields.io/badge/yogya.dev-my_r%C3%A9sum%C3%A9,_as_a_comic-E8473F?style=for-the-badge&labelColor=111318" alt="yogya.dev: my résumé, as a comic"></a>
-  <a href="https://yogya.dev/resume/"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-FFD84A?style=for-the-badge&logoColor=111318" alt="Résumé"></a>
-  <a href="https://yogya.dev/writing"><img src="https://img.shields.io/badge/Blog-FFFDF5?style=for-the-badge" alt="Blog"></a>
+  <a href="https://yogya.dev"><img src="https://img.shields.io/badge/yogya.dev-F7D417?style=for-the-badge" alt="yogya.dev"></a>
+  <a href="https://yogya.dev/Yogya_Chugh_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-000000?style=for-the-badge" alt="Résumé (PDF)"></a>
+  <a href="https://yogya.dev/#notes"><img src="https://img.shields.io/badge/Notes-000000?style=for-the-badge" alt="Notes"></a>
 </p>
 
 ## Hey, I'm Yogya 👋
 
 I build things to find out how they work. Right now I'm a **Software Engineering Intern at [Meant2Bae](https://www.meant2bae.com)**, building **[ScreenDemons](https://screendemons.app)** as a freelancer, and working on **Burrow** (formerly AnyStudio) on the side.
 
-My whole résumé is a comic at **[yogya.dev](https://yogya.dev)**. It's the fastest way to see what I've done.
+Everything I've built is at **[yogya.dev](https://yogya.dev)**. It's the fastest way to see what I've done.
 
 ## Highlights
 
@@ -24,8 +24,8 @@ My whole résumé is a comic at **[yogya.dev](https://yogya.dev)**. It's the fas
 
 - **[ScreenDemons](https://screendemons.app)** (freelance): an iPhone and Android app that cuts screen time through challenges with friends. Live on the App Store.
 - **Burrow** (formerly AnyStudio): a compiler, written in Kotlin, that turns a JSON description of an app into one Kotlin Multiplatform project for Android, iOS and desktop, with a web editor and an MCP server for AI coding tools. It started in Rust. In development.
-- **[Webelo](https://github.com/YogyaChugh/Webelo)**: a C++ library that implements the WHATWG DOM standard, with Python bindings and a viewer that draws any web page as a tree. The long-term goal is a full browser.
-- **[Timberly](https://yogya-chugh.itch.io/timberly)**: a lumberjack game with an online leaderboard, for the web, Windows, macOS and Linux. [Play it](https://yogya-chugh.itch.io/timberly) or [read the code](https://github.com/YogyaChugh/Timberly).
+- **[Webelo](https://webelo.yogya.dev)**: a C++ library that implements the WHATWG DOM standard, with Python bindings and a viewer that draws any web page as a tree. The long-term goal is a full browser. [Read the code](https://github.com/YogyaChugh/Webelo).
+- **[Timberly](https://timberly.yogya.dev)**: a lumberjack game with an online leaderboard, for the web, Windows, macOS and Linux. [Play it](https://yogya-chugh.itch.io/timberly) or [read the code](https://github.com/YogyaChugh/Timberly).
 
 ## Tech I use
 
@@ -53,11 +53,11 @@ My whole résumé is a comic at **[yogya.dev](https://yogya.dev)**. It's the fas
 Open to freelance projects and collaborations, in any language with good docs.
 
 <p>
-  <a href="mailto:build@yogya.dev"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://calendly.com/yogya-chugh/30min"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a 30-minute call"></a>
-  <a href="https://www.linkedin.com/in/yogyachugh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://discord.com/users/1114938970883772427"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://hackclub.slack.com/team/U09218J0E94"><img src="https://img.shields.io/badge/Hack_Club_Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Hack Club Slack"></a>
+  <a href="mailto:build@yogya.dev"><img src="https://img.shields.io/badge/Email-F7D417?style=for-the-badge&logo=gmail&logoColor=000000" alt="Email build@yogya.dev"></a>
+  <a href="https://calendly.com/yogya-chugh/30min"><img src="https://img.shields.io/badge/Book_a_call-000000?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a 30-minute call"></a>
+  <a href="https://www.linkedin.com/in/yogyachugh"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://discord.com/users/1114938970883772427"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://hackclub.slack.com/team/U09218J0E94"><img src="https://img.shields.io/badge/Hack_Club_Slack-000000?style=for-the-badge&logo=slack&logoColor=white" alt="Hack Club Slack"></a>
 </p>
 
-<a href="https://yogya.dev/#github"><img src="https://streak-stats.demolab.com/?user=YogyaChugh&background=FFFDF5&border=111318&stroke=111318&ring=E8473F&fire=E8473F&currStreakNum=111318&sideNums=111318&currStreakLabel=E8473F&sideLabels=111318&dates=555555&border_radius=0" alt="Yogya Chugh's GitHub contribution streak"></a>
+<a href="https://yogya.dev"><img src="https://streak-stats.demolab.com/?user=YogyaChugh&background=000000&border=F7D417&stroke=333333&ring=F7D417&fire=F7D417&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=F7D417&sideLabels=A9A9A9&dates=A9A9A9&border_radius=18" alt="Yogya Chugh's GitHub contribution streak"></a>
