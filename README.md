@@ -1,4 +1,4 @@
-<a href="https://yogya.dev"><img src="banner-2026.jpg" alt="Yogya Chugh. I build apps, and everything behind them. yogya.dev" width="100%"></a>
+<a href="https://yogya.dev"><img src="banner-2026.jpg" alt="Yogya Chugh. I build things, and everything behind them. yogya.dev" width="100%"></a>
 
 <p align="center">
   <a href="https://yogya.dev"><img src="https://img.shields.io/badge/yogya.dev-F7D417?style=for-the-badge" alt="yogya.dev"></a>
